@@ -1,0 +1,9 @@
+main.adb:1:19: missing ";"
+main.adb:17:25: "Real" not declared in "Ada"
+main.adb:17:30: missing ";"
+main.adb:18:27: subtype mark required in this context
+main.adb:18:27: found "Ada" declared at ada.ads:16
+main.adb:18:30: ":" should be ":="
+main.adb:26:45: expect Time types for "delay until"
+main.adb:42:48: "PutLine" not declared in "Text_IO"
+main.adb:42:49: possible misspelling of "Put_Line"
