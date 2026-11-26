@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<Locations >
+  <Project>
+    <vfs_file />
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>C:\Users\i0910938\repos\ADA-PA\sesion4\Ejercicio1\src\gestor.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>C:\Users\i0910938\repos\ADA-PA\sesion4\Ejercicio1\src\gestor.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>C:\Users\i0910938\repos\ADA-PA\sesion4\Ejercicio1\src\main.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 41" line=" 23" >
+      <vfs_project />
+      <vfs_file>C:\Users\i0910938\repos\ADA-PA\sesion4\Ejercicio1\src\gestor.adb</vfs_file>
+    </file_marker>
+    <file_marker current="true" column=" 3" line=" 3" >
+      <vfs_project>C:\Users\i0910938\repos\ADA-PA\sesion4\ejercicio1_clase\ejercicio1.gpr</vfs_project>
+      <vfs_file>C:\Users\i0910938\repos\ADA-PA\sesion4\ejercicio1_clase\src\gestorsincronizacion.ads</vfs_file>
+    </file_marker>
+  </Project>
+</Locations>
