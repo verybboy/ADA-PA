@@ -1,0 +1,1 @@
+Este proyecto corresponde al ejemplo "Control de entrada/salida" de la página 18 del Tema 7 - Tiempo de abastracción

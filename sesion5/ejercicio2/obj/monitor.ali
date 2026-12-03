@@ -1,0 +1,118 @@
+V "GNAT Lib v2015"
+A -gnatA
+A -mtune=generic
+A -march=pentiumpro
+P ZX
+
+RN
+RV NO_DELAY
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_PROTECTED_TYPES
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV SPARK_05
+
+U monitor%b		monitor.adb		5fb62fea NE OO PK
+W ada.real_time.delays%s  a-retide.adb		a-retide.ali
+W ada.tags%s		a-tags.adb		a-tags.ali
+W system%s		system.ads		system.ali
+W system.soft_links%s	s-soflin.adb		s-soflin.ali
+W system.tasking.protected_objects%s  s-taprob.adb  s-taprob.ali
+
+U monitor%s		monitor.ads		5f2b4020 EE NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.exceptions%s	a-except.adb		a-except.ali
+W ada.real_time%s	a-reatim.adb		a-reatim.ali
+W ada.real_time.timing_events%s  a-rttiev.adb	a-rttiev.ali
+W ada.tags%s		a-tags.adb		a-tags.ali
+W system%s		system.ads		system.ali
+W system.tasking.protected_objects%s  s-taprob.adb  s-taprob.ali
+W text_io%s		text_io.ads		text_io.ali
+
+D ada.ads		20150518132148 3ffc8e18 ada%s
+D a-except.ads		20150518132148 5250cb69 ada.exceptions%s
+D a-finali.ads		20150518132148 69f99942 ada.finalization%s
+D a-ioexce.ads		20150518132148 e4a01f64 ada.io_exceptions%s
+D a-reatim.ads		20150518132148 a5838d5a ada.real_time%s
+D a-retide.ads		20150518132148 081cdaa4 ada.real_time.delays%s
+D a-rttiev.ads		20150518132148 22f35a33 ada.real_time.timing_events%s
+D a-stream.ads		20150518132148 119b8fb3 ada.streams%s
+D a-tags.ads		20150518132148 dc4d0634 ada.tags%s
+D a-textio.ads		20150518132148 386df5d4 ada.text_io%s
+D a-unccon.ads		20150518132148 f9eb8f06 ada.unchecked_conversion%s
+D interfac.ads		20150518132148 6033a23f interfaces%s
+D i-c.ads		20150518132148 5421119b interfaces.c%s
+D i-cstrin.ads		20150518132148 341d0ddf interfaces.c.strings%s
+D i-cstrea.ads		20150518132148 e53d8b8e interfaces.c_streams%s
+D monitor.ads		20151123110434 69433dba monitor%s
+D monitor.adb		20161128121012 36f51250 monitor%b
+D system.ads		20150518132150 f4ce8c3a system%s
+D s-atacco.ads		20150518132148 4c36d12f system.address_to_access_conversions%s
+D s-crtl.ads		20150518132148 0ebbdb71 system.crtl%s
+D s-exctab.ads		20150518132148 54135002 system.exception_table%s
+D s-ficobl.ads		20150518132148 078245e4 system.file_control_block%s
+D s-finroo.ads		20150518132148 4ff27390 system.finalization_root%s
+D s-multip.ads		20150518132150 38ac9f73 system.multiprocessors%s
+D s-osinte.ads		20150518132150 2e5b26a9 system.os_interface%s
+D s-parame.ads		20150518132150 7e2a0d7f system.parameters%s
+D s-soflin.ads		20150518132150 aa763b52 system.soft_links%s
+D s-stache.ads		20150518132150 a37c21ec system.stack_checking%s
+D s-stausa.ads		20150518132150 017a0a05 system.stack_usage%s
+D s-stalib.ads		20150518132150 fa0a3617 system.standard_library%s
+D s-stoele.ads		20150518132150 2dc34a04 system.storage_elements%s
+D s-tasinf.ads		20150518132150 601f6b72 system.task_info%s
+D s-taspri.ads		20150518132150 6c1d93d4 system.task_primitives%s
+D s-taprop.ads		20150518132150 1dd2e1b6 system.task_primitives.operations%s
+D s-taskin.ads		20150518132150 339749f0 system.tasking%s
+D s-taprob.ads		20150518132150 502249e3 system.tasking.protected_objects%s
+D s-traent.ads		20150518132150 005bf670 system.traceback_entries%s
+D s-unstyp.ads		20150518132150 9d58a4c0 system.unsigned_types%s
+D s-wchcon.ads		20150518132150 1b7d22d2 system.wch_con%s
+D s-win32.ads		20150518132150 b7f96285 system.win32%s
+D text_io.ads		20150518132150 45d626c9 text_io%s
+X 1 ada.ads
+16K9*Ada 19e8 16|2r6 3r5 4r6 5r5 12r37 14r16 16r28 18r22 18r47 17|4r20 4r45
+. 5r15 8r16 17r10 28r10 33r37
+X 5 a-reatim.ads
+39K13*Real_Time 146e18 16|2w10 3r9 4r10 5r9 12r41 14r20 16r32 18r26 18r51
+. 17|4r24 4r49 5r19 8r20 17r14 28r14 33r41
+45O9*Time<duration> 16|14r30 17|5r29
+50O9*Time_Span<duration> 16|18r36 17|4r34
+57V13*Clock{45O9} 17|8s30 15s20
+59V14*"+"{45O9} 17|9s20 16s28
+89V13*Milliseconds{50O9} 16|18s61 17|4s59
+X 7 a-rttiev.ads
+38K23*Timing_Events 81e32 16|4w20 12r51 16r42 17|17r24 28r24 33r51
+40R9*Timing_Event<3|50R9> 75e14 16|12r65 16r56 17|33r65
+45U14*Set_Handler 17|17s38 28s38
+X 10 a-textio.ads
+263U14*Put_Line 17|24s21 35s18
+X 16 monitor.ads
+7K9*Monitor 20l5 20e12 17|1b14 39l5 39t12
+8W19*codigoControlador 14E7 19l8 19e25 17|2b19 38l8 38t25
+10U17 generar 10<25 17|3b17 18l11 18t18
+10i25 codigo{integer} 17|3b25 11m10
+11U17 validar 11>25 17|21b17 29l11 29t18
+11i25 valor{integer} 17|21b25 23r13
+12U17 Timer 12=23 17|17r82 33b17 36l11 36t16
+12r23 event{7|40R9} 17|33b23
+14o7 nextTime{5|45O9} 17|15r10 16r10 16r20 17r72 28r72
+15i7 dato{integer} 17|10r10 11r18 23r20
+16r7 entradaJitterControl{7|40R9} 17|17r50 28r50
+18o7 entradaPeriodo{5|50O9} 17|16r29
+X 17 monitor.adb
+4o10 intervalo{5|50O9} 9r21
+5o10 hora{5|45O9} 8m10 9m10 9r16 12r22
+X 18 system.ads
+37K9*System 16|1w6 9r33 18|199e11
+100I12*Any_Priority{integer}
+102I12*Interrupt_Priority{100I12} 16|9r40
+X 29 s-stausa.ads
+203U14*Initialize 204i<c,__gnat_stack_usage_initialize>22
+268U14*Output_Results 272i<c,__gnat_stack_usage_output_results>22
+X 41 text_io.ads
+24K9*Text_IO=24:29 16|6w6 17|24r13 35r10
+

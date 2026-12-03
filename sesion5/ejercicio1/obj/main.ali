@@ -1,0 +1,142 @@
+V "GNAT Lib v2015"
+M P W=b
+A -gnatA
+A -mtune=generic
+A -march=pentiumpro
+P ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_LOCAL_PROTECTED_OBJECTS
+RV NO_NESTED_FINALIZATION
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_TASK_HIERARCHY
+RV NO_TASKING
+RV NO_DEFAULT_INITIALIZATION
+RV NO_IMPLEMENTATION_PRAGMAS
+RV SPARK_05
+RV MAX_TASK_ENTRIES=1
+RV MAX_TASKS=1+
+RV MAX_ENTRY_QUEUE_LENGTH=1+
+
+U main%b		main.adb		2a5d13b3 NE OO SU
+W actuadorescritorp%s	actuadorescritorp.adb	actuadorescritorp.ali
+W ada%s			ada.ads			ada.ali
+W ada.exceptions%s	a-except.adb		a-except.ali
+W ada.real_time%s	a-reatim.adb		a-reatim.ali
+W ada.real_time.timing_events%s  a-rttiev.adb	a-rttiev.ali
+W ada.tags%s		a-tags.adb		a-tags.ali
+W sensorlectorp%s	sensorlectorp.adb	sensorlectorp.ali
+W system%s		system.ads		system.ali
+W system.parameters%s	s-parame.adb		s-parame.ali
+W system.soft_links%s	s-soflin.adb		s-soflin.ali
+W system.standard_library%s  s-stalib.adb	s-stalib.ali
+W system.task_info%s	s-tasinf.adb		s-tasinf.ali
+W system.tasking%s	s-taskin.adb		s-taskin.ali
+W system.tasking.protected_objects%s  s-taprob.adb  s-taprob.ali
+W system.tasking.protected_objects.operations%s  s-tpobop.adb  s-tpobop.ali
+W system.tasking.rendezvous%s  s-tasren.adb	s-tasren.ali
+W system.tasking.stages%s  s-tassta.adb		s-tassta.ali
+W text_io%s		text_io.ads		text_io.ali
+
+D actuadorescritorp.ads	20151123081032 d3508fa1 actuadorescritorp%s
+D ada.ads		20150518132148 3ffc8e18 ada%s
+D a-except.ads		20150518132148 5250cb69 ada.exceptions%s
+D a-finali.ads		20150518132148 69f99942 ada.finalization%s
+D a-ioexce.ads		20150518132148 e4a01f64 ada.io_exceptions%s
+D a-reatim.ads		20150518132148 a5838d5a ada.real_time%s
+D a-rttiev.ads		20150518132148 22f35a33 ada.real_time.timing_events%s
+D a-stream.ads		20150518132148 119b8fb3 ada.streams%s
+D a-tags.ads		20150518132148 dc4d0634 ada.tags%s
+D a-textio.ads		20150518132148 386df5d4 ada.text_io%s
+D a-unccon.ads		20150518132148 f9eb8f06 ada.unchecked_conversion%s
+D interfac.ads		20150518132148 6033a23f interfaces%s
+D i-c.ads		20150518132148 5421119b interfaces.c%s
+D i-cstrin.ads		20150518132148 341d0ddf interfaces.c.strings%s
+D i-cstrea.ads		20150518132148 e53d8b8e interfaces.c_streams%s
+D main.adb		20151123080800 6f8e5ee5 main%b
+D sensorlectorp.ads	20151129155406 a0ebbf6d sensorlectorp%s
+D system.ads		20150518132150 f4ce8c3a system%s
+D s-atacco.ads		20150518132148 4c36d12f system.address_to_access_conversions%s
+D s-crtl.ads		20150518132148 0ebbdb71 system.crtl%s
+D s-exctab.ads		20150518132148 54135002 system.exception_table%s
+D s-ficobl.ads		20150518132148 078245e4 system.file_control_block%s
+D s-finroo.ads		20150518132148 4ff27390 system.finalization_root%s
+D s-memory.ads		20150518132150 597d6634 system.memory%s
+D s-multip.ads		20150518132150 38ac9f73 system.multiprocessors%s
+D s-osinte.ads		20150518132150 2e5b26a9 system.os_interface%s
+D s-parame.ads		20150518132150 7e2a0d7f system.parameters%s
+D s-soflin.ads		20150518132150 aa763b52 system.soft_links%s
+D s-stache.ads		20150518132150 a37c21ec system.stack_checking%s
+D s-stausa.ads		20150518132150 017a0a05 system.stack_usage%s
+D s-stalib.ads		20150518132150 fa0a3617 system.standard_library%s
+D s-stalib.adb		20150518132150 f2fe2716 system.standard_library%b
+D s-stoele.ads		20150518132150 2dc34a04 system.storage_elements%s
+D s-tasinf.ads		20150518132150 601f6b72 system.task_info%s
+D s-taspri.ads		20150518132150 6c1d93d4 system.task_primitives%s
+D s-taprop.ads		20150518132150 1dd2e1b6 system.task_primitives.operations%s
+D s-taskin.ads		20150518132150 339749f0 system.tasking%s
+D s-taprob.ads		20150518132150 502249e3 system.tasking.protected_objects%s
+D s-tpoben.ads		20150518132150 b641f948 system.tasking.protected_objects.entries%s
+D s-tpobop.ads		20150518132150 5f548bb3 system.tasking.protected_objects.operations%s
+D s-tasren.ads		20150518132150 a67a9949 system.tasking.rendezvous%s
+D s-tassta.ads		20150518132150 70812003 system.tasking.stages%s
+D s-traent.ads		20150518132150 005bf670 system.traceback_entries%s
+D s-unstyp.ads		20150518132150 9d58a4c0 system.unsigned_types%s
+D s-wchcon.ads		20150518132150 1b7d22d2 system.wch_con%s
+D s-win32.ads		20150518132150 b7f96285 system.win32%s
+D text_io.ads		20150518132150 45d626c9 text_io%s
+X 1 actuadorescritorp.ads
+7K9*ActuadorEscritorP 21e22 16|9w6 10r5
+8I9*ActuadorDato<integer> 16|18r37 27r18 53r41
+9W19*ActuadorEscritor 20e24 16|49r15
+11U17 iniciar 16|51s14
+12U17 escribir 16|54s20
+X 2 ada.ads
+16K9*Ada 19e8 16|2r6 3r6 5r5 6r5
+X 6 a-reatim.ads
+39K13*Real_Time 146e18 16|2w10 3r10 5r9 6r9
+X 7 a-rttiev.ads
+38K23*Timing_Events 81e32 16|3w20 6r19
+X 16 main.adb
+12U11*Main 12b11 67l5 67t9
+13T14 lector 15l8 15e14 22r46 37b14 46l8 46t14 60r14
+14Y13 leer 14<18 30s18 42b17 44l14 44t18
+14i18 datoEntrada{17|8I9} 43m26 43r26
+17T14 escritor 19l8 19e16 22r68 48b14 57l8 57t16 61r14
+18Y13 escribir 18>22 32s17 53b17 55l14 55t22
+18i22 datoSalida{1|8I9} 54r29
+22T14 AlgoritmoControl 22d31 22d54 25b14 34l8 34t24 62r12
+26i7 datoEntrada{17|8I9} 30m23
+27i7 datoSalida{1|8I9} 32r26
+38w7 entrada{17|10W19} 40r7 43r13
+42i22 datoEntrada{17|8I9}
+49w7 salida{1|9W19} 51r7 54r13
+53i26 datoSalida{1|8I9}
+60t4 l{13T14} 62m29 62r29
+61t4 e{17T14} 62m39 62r39
+62t4 control{22T14}
+X 17 sensorlectorp.ads
+7K9*SensorLectorP 16|7w6 8r5 17|23e18
+8I9*SensorDato<integer> 16|14r35 26r19 42r39
+10W19*SensorLector 16|38r16 17|22e20
+12U17 iniciar 16|40s15
+13Y13 leer 16|43s21
+X 18 system.ads
+37K9*System 16|4w6 18|199e11
+67M9*Address
+X 24 s-memory.ads
+53V13*Alloc{18|67M9} 103i<c,__gnat_malloc>22
+68U14*Free 104i<c,__gnat_free>22
+76V13*Realloc{18|67M9} 105i<c,__gnat_realloc>22
+X 30 s-stausa.ads
+203U14*Initialize 204i<c,__gnat_stack_usage_initialize>22
+268U14*Output_Results 272i<c,__gnat_stack_usage_output_results>22
+X 32 s-stalib.adb
+93U14 Break_Start 94i<c,__gnat_break_start>22
+X 47 text_io.ads
+24K9*Text_IO=24:29 16|1w6
+
