@@ -1,3 +1,4 @@
+pragma Warnings (Off);
 pragma Ada_95;
 pragma Source_File_Name (ada_main, Spec_File_Name => "b__main.ads");
 pragma Source_File_Name (ada_main, Body_File_Name => "b__main.adb");
@@ -7,36 +8,41 @@ with System.Restrictions;
 with Ada.Exceptions;
 
 package body ada_main is
-   pragma Warnings (Off);
 
-   E112 : Short_Integer; pragma Import (Ada, E112, "system__os_lib_E");
+   E068 : Short_Integer; pragma Import (Ada, E068, "system__os_lib_E");
    E011 : Short_Integer; pragma Import (Ada, E011, "system__soft_links_E");
    E021 : Short_Integer; pragma Import (Ada, E021, "system__exception_table_E");
-   E148 : Short_Integer; pragma Import (Ada, E148, "ada__containers_E");
-   E102 : Short_Integer; pragma Import (Ada, E102, "ada__io_exceptions_E");
-   E087 : Short_Integer; pragma Import (Ada, E087, "ada__tags_E");
-   E101 : Short_Integer; pragma Import (Ada, E101, "ada__streams_E");
-   E051 : Short_Integer; pragma Import (Ada, E051, "interfaces__c_E");
-   E053 : Short_Integer; pragma Import (Ada, E053, "interfaces__c__strings_E");
+   E064 : Short_Integer; pragma Import (Ada, E064, "ada__io_exceptions_E");
+   E048 : Short_Integer; pragma Import (Ada, E048, "ada__strings_E");
+   E036 : Short_Integer; pragma Import (Ada, E036, "ada__containers_E");
    E023 : Short_Integer; pragma Import (Ada, E023, "system__exceptions_E");
-   E115 : Short_Integer; pragma Import (Ada, E115, "system__file_control_block_E");
-   E106 : Short_Integer; pragma Import (Ada, E106, "system__file_io_E");
-   E110 : Short_Integer; pragma Import (Ada, E110, "system__finalization_root_E");
-   E108 : Short_Integer; pragma Import (Ada, E108, "ada__finalization_E");
-   E156 : Short_Integer; pragma Import (Ada, E156, "system__storage_pools_E");
-   E150 : Short_Integer; pragma Import (Ada, E150, "system__finalization_masters_E");
-   E160 : Short_Integer; pragma Import (Ada, E160, "system__storage_pools__subpools_E");
-   E069 : Short_Integer; pragma Import (Ada, E069, "system__task_info_E");
    E015 : Short_Integer; pragma Import (Ada, E015, "system__secondary_stack_E");
-   E170 : Short_Integer; pragma Import (Ada, E170, "system__tasking__initialization_E");
-   E043 : Short_Integer; pragma Import (Ada, E043, "ada__real_time_E");
-   E147 : Short_Integer; pragma Import (Ada, E147, "ada__real_time__timing_events_E");
-   E099 : Short_Integer; pragma Import (Ada, E099, "ada__text_io_E");
-   E139 : Short_Integer; pragma Import (Ada, E139, "system__tasking__protected_objects_E");
-   E176 : Short_Integer; pragma Import (Ada, E176, "system__tasking__protected_objects__entries_E");
-   E174 : Short_Integer; pragma Import (Ada, E174, "system__tasking__queuing_E");
-   E166 : Short_Integer; pragma Import (Ada, E166, "system__tasking__stages_E");
-   E137 : Short_Integer; pragma Import (Ada, E137, "monitor_E");
+   E074 : Short_Integer; pragma Import (Ada, E074, "interfaces__c_E");
+   E050 : Short_Integer; pragma Import (Ada, E050, "ada__strings__maps_E");
+   E054 : Short_Integer; pragma Import (Ada, E054, "ada__strings__maps__constants_E");
+   E076 : Short_Integer; pragma Import (Ada, E076, "system__object_reader_E");
+   E043 : Short_Integer; pragma Import (Ada, E043, "system__dwarf_lines_E");
+   E035 : Short_Integer; pragma Import (Ada, E035, "system__traceback__symbolic_E");
+   E101 : Short_Integer; pragma Import (Ada, E101, "interfaces__c__strings_E");
+   E116 : Short_Integer; pragma Import (Ada, E116, "system__task_info_E");
+   E130 : Short_Integer; pragma Import (Ada, E130, "ada__tags_E");
+   E140 : Short_Integer; pragma Import (Ada, E140, "ada__streams_E");
+   E148 : Short_Integer; pragma Import (Ada, E148, "system__file_control_block_E");
+   E147 : Short_Integer; pragma Import (Ada, E147, "system__finalization_root_E");
+   E145 : Short_Integer; pragma Import (Ada, E145, "ada__finalization_E");
+   E144 : Short_Integer; pragma Import (Ada, E144, "system__file_io_E");
+   E187 : Short_Integer; pragma Import (Ada, E187, "system__storage_pools_E");
+   E183 : Short_Integer; pragma Import (Ada, E183, "system__finalization_masters_E");
+   E191 : Short_Integer; pragma Import (Ada, E191, "system__storage_pools__subpools_E");
+   E095 : Short_Integer; pragma Import (Ada, E095, "ada__real_time_E");
+   E138 : Short_Integer; pragma Import (Ada, E138, "ada__text_io_E");
+   E201 : Short_Integer; pragma Import (Ada, E201, "system__tasking__initialization_E");
+   E168 : Short_Integer; pragma Import (Ada, E168, "system__tasking__protected_objects_E");
+   E207 : Short_Integer; pragma Import (Ada, E207, "system__tasking__protected_objects__entries_E");
+   E205 : Short_Integer; pragma Import (Ada, E205, "system__tasking__queuing_E");
+   E197 : Short_Integer; pragma Import (Ada, E197, "system__tasking__stages_E");
+   E176 : Short_Integer; pragma Import (Ada, E176, "ada__real_time__timing_events_E");
+   E166 : Short_Integer; pragma Import (Ada, E166, "monitor_E");
 
    Local_Priority_Specific_Dispatching : constant String := "";
    Local_Interrupt_States : constant String := "";
@@ -49,48 +55,48 @@ package body ada_main is
          procedure F1;
          pragma Import (Ada, F1, "ada__real_time__timing_events__finalize_body");
       begin
-         E147 := E147 - 1;
+         E176 := E176 - 1;
          F1;
       end;
-      E176 := E176 - 1;
       declare
          procedure F2;
-         pragma Import (Ada, F2, "system__tasking__protected_objects__entries__finalize_spec");
+         pragma Import (Ada, F2, "ada__real_time__timing_events__finalize_spec");
       begin
          F2;
       end;
-      E099 := E099 - 1;
+      E207 := E207 - 1;
       declare
          procedure F3;
-         pragma Import (Ada, F3, "ada__text_io__finalize_spec");
+         pragma Import (Ada, F3, "system__tasking__protected_objects__entries__finalize_spec");
       begin
          F3;
       end;
+      E138 := E138 - 1;
       declare
          procedure F4;
-         pragma Import (Ada, F4, "ada__real_time__timing_events__finalize_spec");
+         pragma Import (Ada, F4, "ada__text_io__finalize_spec");
       begin
          F4;
       end;
+      E191 := E191 - 1;
       declare
          procedure F5;
-         pragma Import (Ada, F5, "system__file_io__finalize_body");
+         pragma Import (Ada, F5, "system__storage_pools__subpools__finalize_spec");
       begin
-         E106 := E106 - 1;
          F5;
       end;
-      E150 := E150 - 1;
-      E160 := E160 - 1;
+      E183 := E183 - 1;
       declare
          procedure F6;
-         pragma Import (Ada, F6, "system__storage_pools__subpools__finalize_spec");
+         pragma Import (Ada, F6, "system__finalization_masters__finalize_spec");
       begin
          F6;
       end;
       declare
          procedure F7;
-         pragma Import (Ada, F7, "system__finalization_masters__finalize_spec");
+         pragma Import (Ada, F7, "system__file_io__finalize_body");
       begin
+         E144 := E144 - 1;
          F7;
       end;
       declare
@@ -150,6 +156,8 @@ package body ada_main is
       pragma Import (C, Default_Stack_Size, "__gl_default_stack_size");
       Leap_Seconds_Support : Integer;
       pragma Import (C, Leap_Seconds_Support, "__gl_leap_seconds_support");
+      Bind_Env_Addr : System.Address;
+      pragma Import (C, Bind_Env_Addr, "__gl_bind_env_addr");
 
       procedure Runtime_Initialize (Install_Handler : Integer);
       pragma Import (C, Runtime_Initialize, "__gnat_runtime_initialize");
@@ -178,21 +186,23 @@ package body ada_main is
            False, False, False, False, False, False, False, False, 
            False, False, False, False, False, False, False, False, 
            False, False, False, False, False, False, False, False, 
-           True, False, False, False, False, False, False, False, 
-           False, False, False, False, False, False),
+           False, False, False, False, True, False, False, False, 
+           False, False, False, False, False, False, False, False, 
+           False, False, False),
          Value => (0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
          Violated =>
           (False, False, False, True, True, False, False, False, 
            False, False, True, True, True, True, False, False, 
-           True, False, False, True, True, False, True, True, 
-           False, True, True, True, True, False, False, True, 
-           False, True, False, True, True, False, True, False, 
-           True, True, False, False, False, True, False, False, 
-           False, True, False, True, False, False, True, False, 
-           True, False, True, True, True, False, False, True, 
-           False, False, True, False, True, True, False, True, 
-           True, True, False, True, False, False, False, False, 
-           False, False, True, False, True, False),
+           False, False, False, True, True, False, True, True, 
+           False, True, True, True, True, False, False, False, 
+           False, False, True, True, True, True, False, True, 
+           False, True, True, False, False, False, True, False, 
+           False, False, True, False, True, False, False, False, 
+           True, False, True, False, True, True, True, False, 
+           False, True, False, True, True, True, False, True, 
+           True, False, True, True, True, True, False, False, 
+           True, False, False, False, False, False, False, True, 
+           False, True, False),
          Count => (0, 0, 0, 0, 0, 0, 2, 0, 1, 0),
          Unknown => (False, False, False, False, False, False, True, False, True, False));
       Priority_Specific_Dispatching :=
@@ -213,64 +223,76 @@ package body ada_main is
       System.Soft_Links'Elab_Spec;
       System.Exception_Table'Elab_Body;
       E021 := E021 + 1;
-      Ada.Containers'Elab_Spec;
-      E148 := E148 + 1;
       Ada.Io_Exceptions'Elab_Spec;
-      E102 := E102 + 1;
-      Ada.Tags'Elab_Spec;
-      Ada.Streams'Elab_Spec;
-      E101 := E101 + 1;
-      Interfaces.C'Elab_Spec;
-      Interfaces.C.Strings'Elab_Spec;
+      E064 := E064 + 1;
+      Ada.Strings'Elab_Spec;
+      E048 := E048 + 1;
+      Ada.Containers'Elab_Spec;
+      E036 := E036 + 1;
       System.Exceptions'Elab_Spec;
       E023 := E023 + 1;
-      System.File_Control_Block'Elab_Spec;
-      E115 := E115 + 1;
-      System.Finalization_Root'Elab_Spec;
-      E110 := E110 + 1;
-      Ada.Finalization'Elab_Spec;
-      E108 := E108 + 1;
-      System.Storage_Pools'Elab_Spec;
-      E156 := E156 + 1;
-      System.Finalization_Masters'Elab_Spec;
-      System.Storage_Pools.Subpools'Elab_Spec;
-      System.Task_Info'Elab_Spec;
-      E069 := E069 + 1;
-      E160 := E160 + 1;
-      System.Finalization_Masters'Elab_Body;
-      E150 := E150 + 1;
-      System.File_Io'Elab_Body;
-      E106 := E106 + 1;
-      E053 := E053 + 1;
-      E051 := E051 + 1;
-      Ada.Tags'Elab_Body;
-      E087 := E087 + 1;
       System.Soft_Links'Elab_Body;
       E011 := E011 + 1;
+      Interfaces.C'Elab_Spec;
       System.Os_Lib'Elab_Body;
-      E112 := E112 + 1;
+      E068 := E068 + 1;
+      Ada.Strings.Maps'Elab_Spec;
+      Ada.Strings.Maps.Constants'Elab_Spec;
+      E054 := E054 + 1;
       System.Secondary_Stack'Elab_Body;
       E015 := E015 + 1;
-      System.Tasking.Initialization'Elab_Body;
-      E170 := E170 + 1;
+      System.Object_Reader'Elab_Spec;
+      System.Dwarf_Lines'Elab_Spec;
+      E043 := E043 + 1;
+      E074 := E074 + 1;
+      E050 := E050 + 1;
+      System.Traceback.Symbolic'Elab_Body;
+      E035 := E035 + 1;
+      E076 := E076 + 1;
+      Interfaces.C.Strings'Elab_Spec;
+      E101 := E101 + 1;
+      System.Task_Info'Elab_Spec;
+      E116 := E116 + 1;
+      Ada.Tags'Elab_Spec;
+      Ada.Tags'Elab_Body;
+      E130 := E130 + 1;
+      Ada.Streams'Elab_Spec;
+      E140 := E140 + 1;
+      System.File_Control_Block'Elab_Spec;
+      E148 := E148 + 1;
+      System.Finalization_Root'Elab_Spec;
+      E147 := E147 + 1;
+      Ada.Finalization'Elab_Spec;
+      E145 := E145 + 1;
+      System.File_Io'Elab_Body;
+      E144 := E144 + 1;
+      System.Storage_Pools'Elab_Spec;
+      E187 := E187 + 1;
+      System.Finalization_Masters'Elab_Spec;
+      System.Finalization_Masters'Elab_Body;
+      E183 := E183 + 1;
+      System.Storage_Pools.Subpools'Elab_Spec;
+      E191 := E191 + 1;
       Ada.Real_Time'Elab_Spec;
       Ada.Real_Time'Elab_Body;
-      E043 := E043 + 1;
-      Ada.Real_Time.Timing_Events'Elab_Spec;
+      E095 := E095 + 1;
       Ada.Text_Io'Elab_Spec;
       Ada.Text_Io'Elab_Body;
-      E099 := E099 + 1;
+      E138 := E138 + 1;
+      System.Tasking.Initialization'Elab_Body;
+      E201 := E201 + 1;
       System.Tasking.Protected_Objects'Elab_Body;
-      E139 := E139 + 1;
+      E168 := E168 + 1;
       System.Tasking.Protected_Objects.Entries'Elab_Spec;
-      E176 := E176 + 1;
+      E207 := E207 + 1;
       System.Tasking.Queuing'Elab_Body;
-      E174 := E174 + 1;
+      E205 := E205 + 1;
       System.Tasking.Stages'Elab_Body;
-      E166 := E166 + 1;
+      E197 := E197 + 1;
+      Ada.Real_Time.Timing_Events'Elab_Spec;
       Ada.Real_Time.Timing_Events'Elab_Body;
-      E147 := E147 + 1;
-      E137 := E137 + 1;
+      E176 := E176 + 1;
+      E166 := E166 + 1;
    end adainit;
 
    procedure Ada_Main_Program;
@@ -306,11 +328,11 @@ package body ada_main is
    end;
 
 --  BEGIN Object file/option list
-   --   C:\datos\Fran\clases\prog. avanzada\2012\apuntes\tema 7 Tiempo real abstraccion sesion 5\tema 6 ejercicios\ejemplo 02\obj\Monitor.o
-   --   C:\datos\Fran\clases\prog. avanzada\2012\apuntes\tema 7 Tiempo real abstraccion sesion 5\tema 6 ejercicios\ejemplo 02\obj\main.o
-   --   -LC:\datos\Fran\clases\prog. avanzada\2012\apuntes\tema 7 Tiempo real abstraccion sesion 5\tema 6 ejercicios\ejemplo 02\obj\
-   --   -LC:\datos\Fran\clases\prog. avanzada\2012\apuntes\tema 7 Tiempo real abstraccion sesion 5\tema 6 ejercicios\ejemplo 02\obj\
-   --   -LC:/program files (x86)/gnat/2015/lib/gcc/i686-pc-mingw32/4.9.3/adalib/
+   --   C:\Users\i0910938\repos\ADA-PA\sesion5\ejercicio2\obj\Monitor.o
+   --   C:\Users\i0910938\repos\ADA-PA\sesion5\ejercicio2\obj\main.o
+   --   -LC:\Users\i0910938\repos\ADA-PA\sesion5\ejercicio2\obj\
+   --   -LC:\Users\i0910938\repos\ADA-PA\sesion5\ejercicio2\obj\
+   --   -LC:/gnat/2017/lib/gcc/i686-pc-mingw32/6.3.1/adalib/
    --   -static
    --   -lgnarl
    --   -lgnat

@@ -10,12 +10,12 @@ with ActuadorEscritorP;
 use ActuadorEscritorP;
 
 procedure Main is
-   task type lector is
-      entry leer(datoEntrada: out SensorDato);
+   task type lector is --Tarea lectora
+      entry leer(datoEntrada: out SensorDato); --Variable para saber el dato del sensor
    end lector;
 
-   task type escritor is
-      entry escribir(datoSalida: in ActuadorDato);
+   task type escritor is --Tarea escritora
+      entry escribir(datoSalida: in ActuadorDato); --Variable para establecer un dato del sensor
    end escritor;
 
 
@@ -27,9 +27,9 @@ procedure Main is
       datoSalida:ActuadorDato;
    begin
       loop
-         entrada.leer(datoEntrada);
+         lector.leer(datoEntrada);
          --procesar datos
-         salida.escribir(datoSalida);
+         escritor.escribir(datoSalida);
       end loop;
    end AlgoritmoControl;
 
@@ -38,7 +38,7 @@ procedure Main is
       entrada: SensorLector;
    begin
       entrada.iniciar;
-      loop
+      loop --En este loop se trata la entrada
          accept leer(datoEntrada: out SensorDato) do
             entrada.leer(datoEntrada);
          end leer;
@@ -49,7 +49,7 @@ procedure Main is
       salida: ActuadorEscritor;
    begin
       salida.iniciar;
-      loop
+      loop --Se queda esperando a que una tarea la llame y le paso el dato
          accept escribir(datoSalida: in ActuadorDato) do
             salida.escribir(datoSalida);
          end escribir;

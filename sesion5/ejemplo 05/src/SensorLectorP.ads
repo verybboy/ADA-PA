@@ -9,7 +9,7 @@ package SensorLectorP is
    protected type SensorLector is
 
 
-      pragma Interrupt_Priority(System.Interrupt_Priority'Last);
+      pragma Interrupt_Priority(System.Interrupt_Priority'Last); --¿Establece la prioridad? ¿No puede tener más prioridad que el objeto protegido?
       procedure iniciar;
       entry leer(dato:out SensorDato);
       procedure Timer(event: in out Ada.Real_Time.Timing_Events.Timing_Event);

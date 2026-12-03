@@ -7,7 +7,7 @@ package body Monitor is
          --tardo un segundo en generar la clave
          hora:=Ada.Real_Time.Clock;
          hora:=hora+intervalo;
-         dato:=1234;
+         dato:=123;
          codigo:=dato;
          delay until hora;
 

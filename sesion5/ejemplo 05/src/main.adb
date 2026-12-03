@@ -31,6 +31,7 @@ begin
    sl.iniciar;
    --delay 0.26;
    ae.iniciar;
+   -- ¿Se ejecuta en paralelo al Algoritmo de Control?
 end Main;
 
 
